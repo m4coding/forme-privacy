@@ -1,4 +1,4 @@
-# Forme privacy notice
+# Cutivo privacy notice
 
 Static pre-release notice for the hairstyle analysis and recommendation project. The app is not released. Final operator identity, actual providers/regions/retention and all required translations must be verified before this notice becomes a production privacy policy.
 
